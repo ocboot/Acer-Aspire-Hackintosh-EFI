@@ -1,0 +1,99 @@
+{
+  "repo": "Acer-Aspire-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer Aspire",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Aspire (11 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "aspire"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/A315-54",
+      "slug": "acer-aspire-a315-54-efi",
+      "title_en": "Acer Aspire A315-54",
+      "folder": "Acer-Aspire-A315-54",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/A317-51K",
+      "slug": "acer-aspire-a317-51k-efi",
+      "title_en": "Acer Aspire A317-51K",
+      "folder": "Acer-Aspire-A317-51K",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/E5-571G-471G-V3-572G",
+      "slug": "acer-aspire-e5-571g-471g-v3-572g-efi",
+      "title_en": "Acer Aspire E5-571G-471G-V3-572G",
+      "folder": "Acer-Aspire-E5-571G-471G-V3-572G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/E5-572G",
+      "slug": "acer-aspire-e5-572g-efi",
+      "title_en": "Acer Aspire E5-572G",
+      "folder": "Acer-Aspire-E5-572G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/E5-575G",
+      "slug": "acer-aspire-e5-575g-efi",
+      "title_en": "Acer Aspire E5-575G",
+      "folder": "Acer-Aspire-E5-575G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/S7-391",
+      "slug": "acer-s7-391-efi",
+      "title_en": "Acer Aspire S7-391",
+      "folder": "Acer-Aspire-S7-391",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/S7-392",
+      "slug": "acer-aspire-s7-392-efi",
+      "title_en": "Acer Aspire S7-392",
+      "folder": "Acer-Aspire-S7-392",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/V3-571G-471G-E1-471G-421-431-531-TravelMate-P243",
+      "slug": "acer-aspire-v3-e1-travelmate-p243-efi",
+      "title_en": "Acer Aspire V3-571G-471G-E1-471G-421-431-531-TravelMate-P243",
+      "folder": "Acer-Aspire-V3-571G-471G-E1-471G-421-431-531-TravelMate-P243",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/V5-471G-571G",
+      "slug": "acer-aspire-v5-471g-571g-efi",
+      "title_en": "Acer Aspire V5-471G-571G",
+      "folder": "Acer-Aspire-V5-471G-571G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/V5-473G",
+      "slug": "acer-aspire-v5-473g-efi",
+      "title_en": "Acer Aspire V5-473G",
+      "folder": "Acer-Aspire-V5-473G",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Acer/Aspire/VN7-591G-791G",
+      "slug": "acer-aspire-vn7-591g-791g-efi",
+      "title_en": "Acer Aspire VN7-591G-791G",
+      "folder": "Acer-Aspire-VN7-591G-791G",
+      "version": "1.0.8"
+    }
+  ]
+}
