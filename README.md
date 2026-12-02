@@ -17,17 +17,17 @@
 
 ## Supported Models
 
-- **Acer Aspire A315-54** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A315-54-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a315-54-efi/)
-- **Acer Aspire A317-51K** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A317-51K-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a317-51k-efi/)
-- **Acer Aspire E5-571G-471G-V3-572G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-571G-471G-V3-572G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-571g-471g-v3-572g-efi/)
-- **Acer Aspire E5-572G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-572G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-572g-efi/)
-- **Acer Aspire E5-575G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-575G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-575g-efi/)
-- **Acer Aspire S7-391** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-S7-391-EFI.7z) · [Details](https://ocboot.com/acer-s7-391-efi/)
-- **Acer Aspire S7-392** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-S7-392-EFI.7z) · [Details](https://ocboot.com/acer-aspire-s7-392-efi/)
-- **Acer Aspire V3-571G-471G-E1-471G-421-431-531-TravelMate-P243** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V3-571G-471G-E1-471G-421-431-531-TravelMate-P243-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v3-e1-travelmate-p243-efi/)
-- **Acer Aspire V5-471G-571G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V5-471G-571G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v5-471g-571g-efi/)
-- **Acer Aspire V5-473G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V5-473G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v5-473g-efi/)
-- **Acer Aspire VN7-591G-791G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-VN7-591G-791G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-vn7-591g-791g-efi/)
+- **Acer Aspire A315-54** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A315-54-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a315-54-hackintosh-efi/)
+- **Acer Aspire A317-51K** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A317-51K-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a317-51k-hackintosh-efi/)
+- **Acer Aspire E5-571G-471G-V3-572G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-571G-471G-V3-572G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-571g-471g-v3-572g-hackintosh-efi/)
+- **Acer Aspire E5-572G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-572G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-572g-hackintosh-efi/)
+- **Acer Aspire E5-575G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-E5-575G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-e5-575g-hackintosh-efi/)
+- **Acer Aspire S7-391** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-S7-391-EFI.7z) · [Details](https://ocboot.com/acer-s7-391-hackintosh-efi/)
+- **Acer Aspire S7-392** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-S7-392-EFI.7z) · [Details](https://ocboot.com/acer-aspire-s7-392-hackintosh-efi/)
+- **Acer Aspire V3-571G-471G-E1-471G-421-431-531-TravelMate-P243** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V3-571G-471G-E1-471G-421-431-531-TravelMate-P243-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v3-e1-travelmate-p243-hackintosh-efi/)
+- **Acer Aspire V5-471G-571G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V5-471G-571G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v5-471g-571g-hackintosh-efi/)
+- **Acer Aspire V5-473G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-V5-473G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-v5-473g-hackintosh-efi/)
+- **Acer Aspire VN7-591G-791G** — [EFI Download](https://github.com/ocboot/Acer-Aspire-Hackintosh-EFI/releases/download/latest/Acer-Aspire-VN7-591G-791G-EFI.7z) · [Details](https://ocboot.com/acer-aspire-vn7-591g-791g-hackintosh-efi/)
 
 ## Installation Guide
 
